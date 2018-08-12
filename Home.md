@@ -2,7 +2,7 @@
 
 :fire: Hi! Welcome to the FotW wiki. This wiki is the meta-organizing (or, "steering") space for the FotW project, in which we tinker with some ideas on where the project should go. This is also a container for internal style guides (so, style guides that organizers and contributors can reference for meta-discussions).
 
-** Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria?
+**Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria?
 
 **Voice:** What is the main theme to be presented in the issue, and how will it be presented? How can the specific shape of the issue be most clearly represented to the reader?
 
