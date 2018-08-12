@@ -6,7 +6,7 @@ Here are some descriptions of the pieces we use for organizing. (This is literal
 
 ## Meta-Meta
 
-**Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria?
+**Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria? Note that Criteria is informed by Considerations.
 
 **Voice:** What is the main theme to be presented in the issue, and how will it be presented? How can the specific shape of the issue be most clearly represented to the reader?
 
@@ -30,10 +30,6 @@ There is no such reference for [[Addendum issues]], which have their own topic o
 
 As the first volume, Liberation(1-1) needs to meet certain criteria informed by certain considerations.
 
-### Criteria
-
-* All tools in the issue must be either GUI tools or very simple CLI tools.
-
 ### Considerations
 
 * What are the most overarching, "top-level" things that a radical organization needs?
@@ -46,3 +42,7 @@ As the first volume, Liberation(1-1) needs to meet certain criteria informed by 
     * Security
         * Threat modeling
         * How technology fits into threat models
+
+### Criteria
+
+* All tools in the issue must be either GUI tools or very simple CLI tools.
