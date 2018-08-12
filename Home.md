@@ -38,3 +38,6 @@ As the first volume, Liberation(1-1) needs to meet certain criteria informed by 
     * Communication
         * Asynchronous: Calendars, Organizational space
         * Synchronous: Messaging
+    * Security
+        * Threat modeling
+        * How technology fits into threat models
