@@ -6,9 +6,11 @@ Here are some descriptions of the pieces we use for organizing. (This is literal
 
 ## Meta-Meta
 
-**Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria? Note that Criteria is informed by Considerations.
+**Criteria & Considerations:** What are the goals of the issue? How do the criteria serve those goals? What considerations (concerns or other things to think about) are informed by the criteria? Note that Criteria is informed by Considerations. You can think of Criteria as distillations of Considerations that also serve as concrete touchstones to achieve the goals.
 
-**Voice:** What is the main theme to be presented in the issue, and how will it be presented? How can the specific shape of the issue be most clearly represented to the reader?
+**Voice:** What is the main theme to be presented in the issue, and how will it be presented? How can the specific shape of the issue be most clearly represented to the reader? Voice describes both what the prose will include subject wise, and the style in which the issue will be written.
+
+**Goals:** A summary of the specific goals for the issue, connected to the Criteria determined for the issue.
 
 # Style Guide
 
@@ -19,6 +21,14 @@ Note that we write volumes like so:
 as shorthand to refer to "_Liberation_ is Volume 1, and this is Issue 1" or "_Autonomization_ is Volume 2, and this is Issue 3."
 
 There is no such reference for [[Addendum issues]], which have their own topic on an ad hoc basis.
+
+* **Goals** are meant as explicit articulations that function as a kind of "checksum" (verification) for the Criteria. Therefore, they have a specific structure, written as such:
+
+1. "To make the introduction to good tools for radical organizing as easy as possible, we are going to write a collection of easy guides."
+
+Goals are also best when they incorporate details of Voice, such as:
+
+1. "To make the introduction to good tools for radical organizing as easy as possible, we are going to write a collection of easy guides, introduced by addressing common mistakes witnessed in radical circles."
 
 # Liberation(1-1)
 
@@ -46,3 +56,7 @@ As the first volume, Liberation(1-1) needs to meet certain criteria informed by 
 ### Criteria
 
 * All tools in the issue must be either GUI tools or very simple CLI tools.
+
+## Goals
+
+> :construction: TK-TODO: Write goals for (1-1).
