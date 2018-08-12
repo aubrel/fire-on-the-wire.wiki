@@ -39,6 +39,7 @@ As the first volume, Liberation(1-1) needs to meet certain criteria informed by 
 * What are the most overarching, "top-level" things that a radical organization needs?
     * Basic intro
         * What is the power of digital tools for the grand project of autonomy?
+        * "Capabilities over tools alone." Introduce the technology before the brand and then explain why the specific branded version (eg. Crabgrass, Signal) were chosen as suggestions.
     * Communication
         * Asynchronous: Calendars, Organizational space
         * Synchronous: Messaging
