@@ -1,5 +1,3 @@
-# Liberation(1-1)
-
 ## Considerations
 
 * What are the most overarching, "top-level" things that a radical organization needs?
