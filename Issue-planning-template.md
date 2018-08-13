@@ -10,7 +10,7 @@ This page is a suggested template for starting a new FotW issue. Copy and paste 
 
 > :construction: TK-TODO
 
-# [[Criteria|Style Guide#issue-critera]]
+# [[Criteria|Style Guide#issue-criteria]]
 
 * Criteria description, such as "All tools in the issue must be either GUI tools or very simple CLI tools."
 
