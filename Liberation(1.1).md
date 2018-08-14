@@ -20,12 +20,11 @@
 
 * Re-orient the intended audience to new ways of thinking about digital technologies.
 * Introduce powerful but underutilized and under-appreciated free tools.
-* Include information about tools that serve the three main focuses: synchronous communication, asynchronous communication, and organizing spaces.
 
 ## Criteria
 
 * All tools in the issue must be either GUI tools or very simple CLI tools.
-* There must be tools that cover each of the three main focuses.
+* There must be tools that serve the three main focuses: synchronous communication, asynchronous communication, and organizing spaces.
 
 ## Voice
 
