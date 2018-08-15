@@ -1,10 +1,10 @@
 ## Considerations
 
 * What are the most overarching, "top-level" things that a radical organization needs?
-    * Basic intro
-        * Re-introduce the use of digital technologies as being a shift in a modality of _thinking_.
-        * Contextualize digital tools in the grander goal of autonomy.
-        * "Capabilities over tools alone." Introduce the technology before the brand and then explain why the specific branded version (eg. Crabgrass, Signal) were chosen as suggestions.
+    * Basic introduction
+        * Re-conceptualizing the use of digital technologies as being a shift in a modality of _thinking_.
+        * Contextualizing digital tools in the grander goal of autonomy.
+        * "Capabilities over tools alone." Introducing the technologies themselves before the branded names; then explain why the specific branded version (eg. Crabgrass, Signal) were chosen as suggestions.
     * Asynchronous communication
         * Calendars
         * Organizational spaces
@@ -13,12 +13,14 @@
     * Security
         * Threat modelling
         * How digital technologies fit into different threat models
-            * Technical models
-            * Social models
+            * Technical models (eg. infosec)
+            * Social models (eg. opsec)
 
 ## Goals
 
 * Re-orient the intended audience to new ways of thinking about digital technologies.
+    * Address this issue in a voice that the reader won't have heard in this context before.
+* Make clear the distinction between tools, techniques, and technologies.
 * Introduce powerful but underutilized and under-appreciated free tools.
 
 ## Criteria
