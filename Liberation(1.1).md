@@ -5,11 +5,11 @@
         * Re-conceptualizing the use of digital technologies as being a shift in a modality of _thinking_.
         * Contextualizing digital tools in the grander goal of autonomy.
         * "Capabilities over tools alone." Introducing the technologies themselves before the branded names; then explain why the specific branded version (eg. Crabgrass, Signal) were chosen as suggestions.
+     * Synchronous communication
+        * Messaging
     * Asynchronous communication
         * Calendars
         * Organizational spaces
-     * Synchronous communication
-        * Messaging
     * Security
         * Threat modelling
         * How digital technologies fit into different threat models
